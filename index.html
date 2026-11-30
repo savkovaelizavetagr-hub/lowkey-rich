@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,300;1,400;1,500&family=Inter:wght@300;400;500&display=swap">
 <style>
-/* layout: как «Схема роста блога» и сайт практикума: белое поле, крупный каллиграфичный курсив, светлый гротеск, текст «лесенкой». lowkey-мотив: «снаружи тихо, внутри богато». одна светлая тема намеренно */
+/* layout: как «Схема роста блога»: белое поле, крупный каллиграфичный курсив, светлый гротеск, текст «лесенкой». lowkey-мотив: «снаружи тихо, внутри богато». одна светлая тема намеренно */
 :root{
   --bg:#ffffff;
   --fg:#1c1b19;
@@ -218,6 +218,9 @@ textarea:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{
 .copy-fallback{min-height:160px}
 .mini-btn{display:block;width:fit-content;max-width:100%;padding:10px 18px;border:1px solid var(--taupe);color:var(--taupe);text-decoration:none;font-family:var(--script);font-style:italic;font-size:1.15rem;line-height:1.1;transition:background .15s,color .15s}
 .mini-btn:hover{background:var(--taupe);color:var(--on-deep)}
+.club-cta{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.team-btn{display:block;width:fit-content;max-width:100%;border:1px solid var(--taupe);color:var(--taupe);text-decoration:none;font-family:var(--sans);font-weight:400;font-size:.85rem;line-height:1.3;padding:9px 16px;transition:background .15s,color .15s}
+.team-btn:hover{background:var(--taupe);color:var(--on-deep)}
 
 /* финал */
 .final{padding-block:88px 24px;display:flex;flex-direction:column;gap:24px}
@@ -448,8 +451,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
         <div><label for="a-idea2">Идея 2</label><input type="text" id="a-idea2" data-save autocomplete="off"></div>
         <div><label for="a-idea3">Идея 3</label><input type="text" id="a-idea3" data-save autocomplete="off"></div>
       </div>
-      <p class="small muted indent-s">Если ваш способ вырасти в доходе — блог, приходите на мой практикум «блог нового времени»</p>
-      <div class="indent-s"><a class="mini-btn" href="https://elizavetasavkova.ru/praktikum" target="_blank" rel="noopener">практикум «блог нового времени»</a></div>
+      <p class="small muted indent-s">Если ваш способ вырасти в доходе — блог, приходите в мой закрытый клуб по блогу и личному бренду «Секрет»</p>
+      <div class="indent-s club-cta"><a class="mini-btn" href="https://t.me/blog_reels_club_secret_bot?start=club_secret" target="_blank" rel="noopener">в клуб «Секрет»</a><a class="team-btn" href="https://t.me/savkovaelizaveta" target="_blank" rel="noopener">Если ссылка не открывается, напишите команде</a></div>
     </article>
 
     <article class="step" id="step7">

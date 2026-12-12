@@ -151,10 +151,47 @@ textarea:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{
 /* личная конституция */
 .sub-h{font-family:var(--script);font-style:italic;font-weight:400;font-size:clamp(1.8rem,5.4vw,2.3rem);line-height:1;margin:22px 0 0}
 .task .q-list{display:flex;flex-direction:column;gap:16px}
-/* трекер */
+/* трекер: оформление как воркбук «6 month» */
 .months{display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.months div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding-block:11px;border-bottom:1px solid var(--line);align-items:baseline}
-.months span:first-child{font-family:var(--script);font-style:italic;font-size:1.5rem;line-height:1;color:var(--taupe);font-variant-numeric:lining-nums}
+.months div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:12px;padding-block:10px;border-bottom:1px solid var(--line);align-items:baseline}
+.months span:first-child{font-family:var(--script);font-style:italic;font-size:1.45rem;line-height:1;color:var(--taupe);font-variant-numeric:lining-nums}
+.months small{display:block;color:var(--muted);font-size:.76rem;letter-spacing:.03em;margin-top:2px}
+.trk{--tb:#ebe8dd;--tf:#342b23;--tc:#f4f3ef;--tk:#5e4f40;background:var(--tb);color:var(--tf);padding:22px clamp(14px,4vw,30px) 28px;display:flex;flex-direction:column;gap:18px}
+.trk-tabs{display:flex;flex-wrap:wrap;gap:6px}
+.trk-month,.trk-year{display:flex;flex-direction:column;gap:14px}
+.trk-month[hidden],.trk-year[hidden]{display:none}
+.trk-tabs button{font-family:var(--script);font-style:italic;font-weight:500;font-size:1.15rem;line-height:1;min-width:44px;padding:8px 10px;border:1px solid var(--tf);background:transparent;color:var(--tf);cursor:pointer;border-radius:0;font-variant-numeric:lining-nums}
+.trk-tabs button[aria-selected="true"]{background:var(--tf);color:#f4f1ea}
+.trk-H{font-family:var(--script);font-style:italic;font-weight:500;text-transform:uppercase;letter-spacing:-.03em;line-height:.92;font-size:clamp(2.6rem,9vw,3.6rem)}
+.trk-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.trk-focus{font-size:1rem;line-height:1.45;text-wrap:balance}
+.trk-focus small{display:block;color:#6b635b;font-size:.76rem;letter-spacing:.03em;margin-top:3px}
+.trk-table{display:flex;flex-direction:column;border:1px solid var(--tf)}
+.trk-th,.trk-row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.trk-th{background:var(--tf);color:#f4f1ea;font-size:.8rem;font-weight:400}
+.trk-th span{padding:9px 12px}
+.trk-th span:last-child{text-align:center}
+.trk-row{background:var(--tc);border-top:1px solid var(--tf)}
+.trk-row > *:first-child{padding:10px 12px;font-size:.9rem;line-height:1.35;margin:0;font-weight:300;align-self:center}
+.trk-row small{color:#6b635b;font-size:.72rem;letter-spacing:.03em;margin-left:4px;white-space:nowrap}
+.trk-row > *:last-child{border-left:1px solid var(--tf);min-width:0}
+.trk-row input{border:none;background:transparent;height:100%;min-height:44px;padding:8px 12px;font-size:.95rem}
+.trk-row input:focus-visible{outline:1px solid var(--tk);outline-offset:-3px}
+.trk-row .yn{justify-content:center;align-items:center;gap:6px;padding:6px}
+.trk-row .yn button{min-width:64px;padding:6px 12px;background:#fff;border-color:#c9c3b8}
+.trk-row .yn button[aria-pressed="true"]{background:var(--tf);border-color:var(--tf);color:#f4f1ea}
+@media (max-width:520px){.trk-tabs button{min-width:40px;padding:7px 5px;font-size:1.05rem}.trk-th{display:none}.trk-row{grid-template-columns:1fr}.trk-row > *:last-child{border-left:none;border-top:1px dashed #c9c3b8}.trk-row .yn{justify-content:flex-start;padding:8px 12px}}
+.trk-box{position:relative;border:1px solid var(--tf);padding:18px 16px 14px;display:flex;flex-direction:column;gap:8px;margin-top:6px}
+.trk-box i{position:absolute;width:12px;height:12px;background:var(--tk)}
+.trk-box i:nth-of-type(1){left:-6px;top:-6px}.trk-box i:nth-of-type(2){right:-6px;top:-6px}.trk-box i:nth-of-type(3){left:-6px;bottom:-6px}.trk-box i:nth-of-type(4){right:-6px;bottom:-6px}
+.trk-box label{font-family:var(--script);font-size:1.35rem;font-weight:400;line-height:1.1;margin:0}
+.trk-box textarea{background:transparent;border:none;border-bottom:1px solid #b9b2a6;min-height:96px;padding:6px 0;background-image:repeating-linear-gradient(to bottom,transparent 0,transparent 31px,#cfc9bf 31px,#cfc9bf 32px);line-height:32px}
+.trk-year table{width:100%;border-collapse:collapse;font-size:.88rem;font-variant-numeric:tabular-nums}
+.trk-year th{background:var(--tf);color:#f4f1ea;font-weight:400;font-size:.76rem;text-align:left;padding:8px 8px}
+.trk-year td{background:var(--tc);border:1px solid var(--tf);padding:8px;overflow-wrap:anywhere}
+.trk-year td:first-child{font-family:var(--script);font-style:italic;font-weight:500;font-size:1.1rem;white-space:nowrap}
+.trk-year tr.total td{border-top:2px solid var(--tf);font-weight:400}
+.trk-note{font-size:.8rem;color:#6b635b}
 .dl{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
 .dl .copy-btn{text-decoration:none;display:block}
 /* пример руководства */
@@ -532,35 +569,50 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
         <h2 class="script">трекер на 12 месяцев</h2>
       </div>
       <p class="indent-s">Заполняйте одну страницу в конце каждого месяца — это займёт 5 минут, а через год вы увидите всю картину целиком</p>
+      <p class="indent">Каждый месяц — это один из семи шагов этой статьи. Так за год вы пройдёте их все, а во втором полугодии закрепите</p>
       <div class="months" aria-label="Фокус каждого месяца">
-        <div><span>01</span><span>Считаю базу, настраиваю учёт, распределяю карманы, вхожу в локин</span></div>
-        <div><span>02</span><span>Ищу новые источники дохода, отслеживаю утечки трат</span></div>
-        <div><span>03</span><span>Проверяю: соблюдаю ли потолок базы? Куда я проявляюсь?</span></div>
-        <div><span>04</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
-        <div><span>05</span><span>Считаю динамику капитала. Держу локин</span></div>
-        <div><span>06</span><span>Подвожу итоги полугода. Формулирую цель на следующие полгода</span></div>
-        <div><span>07</span><span>Пересчитываю базу, обновляю карманы, снова вхожу в локин</span></div>
-        <div><span>08</span><span>Ищу новые источники дохода, отслеживаю утечки трат</span></div>
-        <div><span>09</span><span>Проверяю: соблюдаю ли потолок базы? Куда я проявляюсь?</span></div>
-        <div><span>10</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
-        <div><span>11</span><span>Считаю итоговую динамику капитала. Держу локин до конца</span></div>
+        <div><span>01</span><span>Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни<small>шаги 1–2</small></span></div>
+        <div><span>02</span><span>Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их<small>шаг 3</small></span></div>
+        <div><span>03</span><span>Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно<small>шаг 4</small></span></div>
+        <div><span>04</span><span>Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт<small>шаг 5</small></span></div>
+        <div><span>05</span><span>Записываю три идеи роста дохода и пробую первую<small>шаг 6</small></span></div>
+        <div><span>06</span><span>Вхожу в локин. Подвожу итоги полугода<small>шаг 7</small></span></div>
+        <div><span>07</span><span>Пересчитываю базу. Проверяю, сколько осталось до первой цели<small>шаг 2</small></span></div>
+        <div><span>08</span><span>Прохожу lowkey-фильтр перед каждой покупкой вне базы<small>фильтр</small></span></div>
+        <div><span>09</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
+        <div><span>10</span><span>Пробую следующую идею роста дохода<small>шаг 6</small></span></div>
+        <div><span>11</span><span>Считаю итоговую динамику капитала. Держу локин до конца<small>шаги 2, 7</small></span></div>
         <div><span>12</span><span>Подвожу итог года. Формулирую следующую цель</span></div>
       </div>
-      <div class="task">
-        <div class="t-title">каждый месяц я отмечаю</div>
-        <ul class="stars">
-          <li>доход за месяц</li>
-          <li>сколько отложено и инвестировано</li>
-          <li>соблюдён ли потолок базы</li>
-          <li>соблюдён ли локин</li>
-          <li>публикации и проявленность</li>
-          <li>главный инсайт месяца</li>
-          <li>что хочу улучшить в следующем месяце</li>
-        </ul>
+      <div class="trk" id="trk">
+        <div class="trk-tabs" role="tablist" aria-label="Месяц трекера"><button type="button" role="tab" data-m="1" aria-selected="true">01</button><button type="button" role="tab" data-m="2" aria-selected="false">02</button><button type="button" role="tab" data-m="3" aria-selected="false">03</button><button type="button" role="tab" data-m="4" aria-selected="false">04</button><button type="button" role="tab" data-m="5" aria-selected="false">05</button><button type="button" role="tab" data-m="6" aria-selected="false">06</button><button type="button" role="tab" data-m="7" aria-selected="false">07</button><button type="button" role="tab" data-m="8" aria-selected="false">08</button><button type="button" role="tab" data-m="9" aria-selected="false">09</button><button type="button" role="tab" data-m="10" aria-selected="false">10</button><button type="button" role="tab" data-m="11" aria-selected="false">11</button><button type="button" role="tab" data-m="12" aria-selected="false">12</button><button type="button" role="tab" data-m="year" aria-selected="false">год</button></div>
+        <div class="trk-month" id="trk-month">
+          <div class="trk-head"><span class="trk-H">месяц</span><span class="trk-H" id="trk-n">01</span></div>
+          <p class="trk-focus" id="trk-focus"></p>
+          <div class="trk-table">
+          <div class="trk-th"><span>Показатель</span><span>значение / отметка</span></div>
+          <div class="trk-row"><label for="tf-inc">Доход за месяц<small>шаг 6</small></label><input type="text" id="tf-inc" data-f="inc" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-base">Уложилась ли я в свою базу?<small>шаг 2</small></span><div class="yn" role="group" aria-labelledby="tl-base" data-f="base"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-saved">Отложено за месяц<small>шаг 2</small></label><input type="text" id="tf-saved" data-f="saved" autocomplete="off"></div>
+          <div class="trk-row"><label for="tf-total">Накоплено всего<small>шаг 2</small></label><input type="text" id="tf-total" data-f="total" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-work">Все свободные деньги работают под процент?<small>шаг 5</small></span><div class="yn" role="group" aria-labelledby="tl-work" data-f="work"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-eyes">От каких трат «для чужих глаз» отказалась<small>шаг 3</small></label><input type="text" id="tf-eyes" data-f="eyes" autocomplete="off"></div>
+          <div class="trk-row"><label for="tf-grow">Что сделала для роста дохода<small>шаг 6</small></label><input type="text" id="tf-grow" data-f="grow" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-lock">Локин соблюдён?<small>шаг 7</small></span><div class="yn" role="group" aria-labelledby="tl-lock" data-f="lock"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-insight">Главный инсайт месяца</label><input type="text" id="tf-insight" data-f="insight" autocomplete="off"></div>
+          </div>
+          <div class="trk-box"><i></i><i></i><i></i><i></i><label for="tf-better">Что хочу улучшить в следующем месяце:</label><textarea id="tf-better" data-f="better"></textarea></div>
+        </div>
+        <div class="trk-year" id="trk-year" hidden>
+          <div class="trk-head"><span class="trk-H">год на одной странице</span></div>
+          <p class="trk-focus">Цифры подтягиваются из каждого месяца, который вы заполнили</p>
+          <table><thead><tr><th>Месяц</th><th>Доход</th><th>Отложено</th><th>Накоплено всего</th></tr></thead><tbody id="trk-ybody"></tbody></table>
+        </div>
+        <p class="trk-note">Записи трекера сохраняются в этом браузере, как и ответы в заданиях</p>
       </div>
       <div class="dl indent-s">
         <a class="copy-btn" href="files/lowkey-rich-treker-12-mesyacev.pdf" download="Трекер на 12 месяцев · lowkey rich.pdf">скачать трекер для печати</a>
-        <p class="small muted">PDF для печати на A4: по странице на каждый месяц, итоги полугода, год на одной странице и итоги года. Распечатайте и заполняйте от руки</p>
+        <p class="small muted">PDF для печати на A4: как пользоваться, по странице на каждый месяц, итоги полугода, год на одной странице и итоги года. Распечатайте и заполняйте от руки</p>
       </div>
     </div>
   </section>
@@ -661,16 +713,77 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
     bar.addEventListener("click",function(e){var r=bar.getBoundingClientRect();if(a.duration)a.currentTime=Math.max(0,Math.min(1,(e.clientX-r.left)/r.width))*a.duration});
   });
 
+  // трекер на 12 месяцев
+  var TM=[["Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни", "шаги 1–2"], ["Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их", "шаг 3"], ["Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно", "шаг 4"], ["Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт", "шаг 5"], ["Записываю три идеи роста дохода и пробую первую", "шаг 6"], ["Вхожу в локин. Подвожу итоги полугода", "шаг 7"], ["Пересчитываю базу. Проверяю, сколько осталось до первой цели", "шаг 2"], ["Прохожу lowkey-фильтр перед каждой покупкой вне базы", "фильтр"], ["Усиливаю то, что уже работает. Убираю то, что не работает", ""], ["Пробую следующую идею роста дохода", "шаг 6"], ["Считаю итоговую динамику капитала. Держу локин до конца", "шаги 2, 7"], ["Подвожу итог года. Формулирую следующую цель", ""]];
+  var TF=[["inc", "Доход за месяц"], ["base", "Уложилась ли я в свою базу?"], ["saved", "Отложено за месяц"], ["total", "Накоплено всего"], ["work", "Все свободные деньги работают под процент?"], ["eyes", "От каких трат «для чужих глаз» отказалась"], ["grow", "Что сделала для роста дохода"], ["lock", "Локин соблюдён?"], ["insight", "Главный инсайт месяца"], ["better", "Что хочу улучшить в следующем месяце"]];
+  var cur=1,trk=document.getElementById("trk");
+  function tk(m,f){return "lkr-trk-"+m+"-"+f}
+  function pad(n){return (n<10?"0":"")+n}
+  function loadMonth(m){
+    cur=m;
+    document.getElementById("trk-n").textContent=pad(m);
+    var fo=document.getElementById("trk-focus");fo.textContent=TM[m-1][0];
+    if(TM[m-1][1]){var sm=document.createElement("small");sm.textContent=TM[m-1][1];fo.appendChild(sm)}
+    trk.querySelectorAll("#trk-month [data-f]").forEach(function(el){
+      var v=get(tk(m,el.dataset.f))||"";
+      if(el.classList.contains("yn")){el.querySelectorAll("button").forEach(function(b){b.setAttribute("aria-pressed",b.dataset.v===v?"true":"false")})}
+      else el.value=v;
+    });
+  }
+  function num(v){var d=(v||"").replace(/[^\d]/g,"");return d?parseInt(d,10):null}
+  function renderYear(){
+    var body=document.getElementById("trk-ybody");body.innerHTML="";
+    var si=0,ss=0,anyI=false,anyS=false,last="";
+    for(var m=1;m<=12;m++){
+      var inc=get(tk(m,"inc"))||"",sav=get(tk(m,"saved"))||"",tot=get(tk(m,"total"))||"";
+      var tr=document.createElement("tr");
+      [ "месяц "+pad(m),inc,sav,tot ].forEach(function(t){var td=document.createElement("td");td.textContent=t;tr.appendChild(td)});
+      body.appendChild(tr);
+      if(num(inc)!==null){si+=num(inc);anyI=true}
+      if(num(sav)!==null){ss+=num(sav);anyS=true}
+      if(tot.trim())last=tot;
+    }
+    var tr=document.createElement("tr");tr.className="total";
+    [ "за год",anyI?si.toLocaleString("ru-RU"):"",anyS?ss.toLocaleString("ru-RU"):"",last ].forEach(function(t){var td=document.createElement("td");td.textContent=t;tr.appendChild(td)});
+    body.appendChild(tr);
+  }
+  trk.querySelectorAll(".trk-tabs button").forEach(function(b){
+    b.addEventListener("click",function(){
+      trk.querySelectorAll(".trk-tabs button").forEach(function(x){x.setAttribute("aria-selected",x===b?"true":"false")});
+      var isY=b.dataset.m==="year";
+      document.getElementById("trk-month").hidden=isY;document.getElementById("trk-year").hidden=!isY;
+      if(isY)renderYear();else loadMonth(+b.dataset.m);
+    });
+  });
+  trk.querySelectorAll("#trk-month input[data-f],#trk-month textarea[data-f]").forEach(function(el){
+    el.addEventListener("input",function(){set(tk(cur,el.dataset.f),el.value)});
+  });
+  trk.querySelectorAll("#trk-month .yn").forEach(function(g){
+    g.querySelectorAll("button").forEach(function(b){
+      b.addEventListener("click",function(){
+        var on=b.getAttribute("aria-pressed")!=="true",v=on?b.dataset.v:"";
+        set(tk(cur,g.dataset.f),v);
+        g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",(on&&x===b)?"true":"false")});
+      });
+    });
+  });
+  loadMonth(1);
+
   // копирование ответов
   var btn=document.getElementById("copy-answers"),st=document.getElementById("copy-status"),fb=document.getElementById("copy-fallback");
   function collect(){
-    var parts=["Мои ответы · Жизнь lowkey rich",""];
+    var parts=["Мои ответы · lowkey rich: план на год",""];
     document.querySelectorAll("[data-save]").forEach(function(el){
       var lab=document.querySelector('label[for="'+el.id+'"]');
       var name=lab?lab.childNodes[0].textContent.trim():el.id;
       parts.push(name+": "+(el.value.trim()||"—"));
     });
     if(base.value.trim()){parts.push("Год спокойной жизни: "+cy.textContent);parts.push("Капитал под базу: "+cc.textContent)}
+    for(var m=1;m<=12;m++){
+      var lines=[];
+      TF.forEach(function(f){var v=get(tk(m,f[0]));if(v&&v.trim())lines.push(f[1]+(/\?$/.test(f[1])?" ":": ")+v.trim())});
+      if(lines.length){parts.push("");parts.push("Трекер · месяц "+pad(m));parts=parts.concat(lines)}
+    }
     return parts.join("\n");
   }
   btn.addEventListener("click",function(){

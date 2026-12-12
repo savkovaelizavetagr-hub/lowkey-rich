@@ -148,6 +148,15 @@ textarea:focus-visible,input:focus-visible,button:focus-visible,a:focus-visible{
 .two > div{min-width:0}
 @media (max-width:560px){.two{grid-template-columns:1fr}}
 
+/* личная конституция */
+.sub-h{font-family:var(--script);font-style:italic;font-weight:400;font-size:clamp(1.8rem,5.4vw,2.3rem);line-height:1;margin:22px 0 0}
+.task .q-list{display:flex;flex-direction:column;gap:16px}
+/* трекер */
+.months{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.months div{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding-block:11px;border-bottom:1px solid var(--line);align-items:baseline}
+.months span:first-child{font-family:var(--script);font-style:italic;font-size:1.5rem;line-height:1;color:var(--taupe);font-variant-numeric:lining-nums}
+.dl{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.dl .copy-btn{text-decoration:none;display:block}
 /* пример руководства */
 .guide{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border:1px solid var(--line)}
 .guide > div{padding:18px;display:flex;flex-direction:column;gap:10px;min-width:0}
@@ -407,6 +416,22 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       <p class="indent-s">Например, путешествия для меня приоритет, я не готова от них отказываться. Но я легко отказываюсь сейчас от сумок, брендовых вещей и так далее, потому что в данный период моей жизни они не дают мне того ресурса, который дают путешествия</p>
       <p class="indent">И у каждой из нас есть задача понять, какие траты для нас ресурсодающие, от которых мы не можем отказаться, а какие мы можем урезать без урезания своего образа жизни</p>
       <p class="indent-s">У каждой список будет свой, и в этом весь смысл. То, на чём я, например, никогда не экономлю, у кого-то из вас может быть записано в пункт «экономлю спокойно». В этом и суть: важно опираться исключительно на свои ценности и цели</p>
+      <h4 class="sub-h indent-s">личная конституция</h4>
+      <p class="indent-s">Первое, что нужно сделать, — написать свою личную конституцию. Знаете, есть конституция государства, а личной конституции почему-то ни у кого нет</p>
+      <p class="indent">Я выписала: что мне действительно важно, какие у меня ценности, идеалы и принципы, которые я не хочу и не буду нарушать</p>
+      <p class="quote indent-s">не что для кого-то круто, не как кто-то обо мне подумает, а искренне то, что считаю я</p>
+      <p class="indent">Именно из этого потом определяются ваши настоящие ценности — что вам действительно важно. И именно в этот момент уходит желание каких-то импульсивных трат, которые на самом деле навязаны обществом, а не являются вашими</p>
+      <div class="task">
+        <div class="t-title">задание: моя личная конституция</div>
+        <div class="q-list">
+          <div><label for="k-values">Какие у меня ценности и принципы, которые я не хочу и не буду нарушать</label><textarea id="k-values" data-save></textarea></div>
+          <div><label for="k-spend">На что я готова тратить деньги без раздумий — на чём я никогда не буду экономить <span>(например: комфорт, качество еды, здоровье)</span></label><textarea id="k-spend" data-save></textarea></div>
+          <div><label for="k-discomfort">Какие траты доставляют мне внутренний дискомфорт, даже если я могу себе их позволить</label><textarea id="k-discomfort" data-save></textarea></div>
+          <div><label for="k-nobody">Если бы никто не видел моих трат — что бы изменилось в том, что и как я покупаю</label><textarea id="k-nobody" data-save></textarea></div>
+          <div><label for="k-mine">Какая покупка последнего года была на 100% моей — а какая была для чужих глаз</label><textarea id="k-mine" data-save></textarea></div>
+          <div><label for="k-alien">Что в тратах других людей кажется мне чужим, неестественным — то есть неприемлемо лично для меня</label><textarea id="k-alien" data-save></textarea></div>
+        </div>
+      </div>
       <div class="task">
         <div class="t-title">задание: мои правила</div>
         <div class="two">
@@ -497,6 +522,46 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       <p class="quote indent-s">даже если сегодня у вас на счетах ноль, через год вы можете быть абсолютно финансово свободной</p>
       <p class="indent">Вы никогда не знаете, какой проект, какая встреча, какое партнёрство или идея станут поворотными. Но есть одна важная вещь. В этом году я сделала свой самый большой результат в деньгах. И впервые не слила его: 90% я сохранила и приумножила</p>
       <p class="indent-s">Раньше у меня тоже бывали классные результаты. Но деньги просто растворялись, я даже не знаю куда. Большая часть наших денег пропадает незаметно, в незначительных и неосознанных тратах. Lowkey rich — это про то, чтобы ваш прорыв остался с вами</p>
+    </div>
+  </section>
+
+  <section id="tracker">
+    <div class="stack">
+      <div class="head">
+        <p class="lead-sm">план на год</p>
+        <h2 class="script">трекер на 12 месяцев</h2>
+      </div>
+      <p class="indent-s">Заполняйте одну страницу в конце каждого месяца — это займёт 5 минут, а через год вы увидите всю картину целиком</p>
+      <div class="months" aria-label="Фокус каждого месяца">
+        <div><span>01</span><span>Считаю базу, настраиваю учёт, распределяю карманы, вхожу в локин</span></div>
+        <div><span>02</span><span>Ищу новые источники дохода, отслеживаю утечки трат</span></div>
+        <div><span>03</span><span>Проверяю: соблюдаю ли потолок базы? Куда я проявляюсь?</span></div>
+        <div><span>04</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
+        <div><span>05</span><span>Считаю динамику капитала. Держу локин</span></div>
+        <div><span>06</span><span>Подвожу итоги полугода. Формулирую цель на следующие полгода</span></div>
+        <div><span>07</span><span>Пересчитываю базу, обновляю карманы, снова вхожу в локин</span></div>
+        <div><span>08</span><span>Ищу новые источники дохода, отслеживаю утечки трат</span></div>
+        <div><span>09</span><span>Проверяю: соблюдаю ли потолок базы? Куда я проявляюсь?</span></div>
+        <div><span>10</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
+        <div><span>11</span><span>Считаю итоговую динамику капитала. Держу локин до конца</span></div>
+        <div><span>12</span><span>Подвожу итог года. Формулирую следующую цель</span></div>
+      </div>
+      <div class="task">
+        <div class="t-title">каждый месяц я отмечаю</div>
+        <ul class="stars">
+          <li>доход за месяц</li>
+          <li>сколько отложено и инвестировано</li>
+          <li>соблюдён ли потолок базы</li>
+          <li>соблюдён ли локин</li>
+          <li>публикации и проявленность</li>
+          <li>главный инсайт месяца</li>
+          <li>что хочу улучшить в следующем месяце</li>
+        </ul>
+      </div>
+      <div class="dl indent-s">
+        <a class="copy-btn" href="files/lowkey-rich-treker-12-mesyacev.pdf" download="Трекер на 12 месяцев · lowkey rich.pdf">скачать трекер для печати</a>
+        <p class="small muted">PDF для печати на A4: по странице на каждый месяц, итоги полугода, год на одной странице и итоги года. Распечатайте и заполняйте от руки</p>
+      </div>
     </div>
   </section>
 

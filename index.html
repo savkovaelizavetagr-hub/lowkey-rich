@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>План на год: как прийти к финансовой свободе · Елизавета Савкова</title>
-<meta name="description" content="Как внедрить подход lowkey rich в жизнь, чтобы создать в ней качественные изменения. Материал Елизаветы Савковой">
+<meta name="description" content="Трекер на 12 месяцев и статья: что сделать, чтобы начать свой путь в финансовой свободе. Материал Елизаветы Савковой">
 <meta property="og:type" content="website">
 <meta property="og:title" content="План на год: как прийти к финансовой свободе">
-<meta property="og:description" content="Как внедрить подход lowkey rich в жизнь, чтобы создать в ней качественные изменения">
+<meta property="og:description" content="Трекер на 12 месяцев и статья: что сделать, чтобы начать свой путь в финансовой свободе">
 <meta property="og:image" content="https://savkovaelizavetagr-hub.github.io/lowkey-rich/img/og-dec.jpg">
 <meta property="og:url" content="https://savkovaelizavetagr-hub.github.io/lowkey-rich/">
 <meta name="twitter:card" content="summary_large_image">
@@ -89,6 +89,8 @@ html{scroll-behavior:smooth}
 
 /* sections */
 section{padding-block:76px 8px;position:relative}
+section.first-sec{padding-top:0}
+#tracker + .hero{padding-top:76px}
 .head{display:flex;flex-direction:column;gap:4px;position:relative}
 .head h2{font-size:clamp(2.8rem,9.4vw,4.4rem)}
 .head h2.h2-q{font-size:clamp(2.2rem,6.6vw,3.3rem);line-height:1}
@@ -288,18 +290,75 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
     <div class="cover-top"><span>Елизавета Савкова</span><span>материал · декабрь 2026</span></div>
     <div class="cover-title">
       <h1 class="script big2"><span class="l1">План на год:</span> <span class="l2">как прийти к финансовой свободе</span></h1>
+      <p class="sub">трекер на 12 месяцев + статья</p>
     </div>
-    <a class="cover-btn" href="#start">начать читать</a>
+    <a class="cover-btn" href="#tracker">начать читать</a>
   </div>
 </div>
 
 <div class="wrap">
 
+  <section id="tracker" class="first-sec">
+    <div class="stack">
+      <div class="head">
+        <p class="lead-sm">план на год</p>
+        <h2 class="script">трекер на 12 месяцев</h2>
+      </div>
+      <p class="indent-s">Заполняйте одну страницу в конце каждого месяца — это займёт 5 минут, а через год вы увидите всю картину целиком</p>
+      <p class="indent">Каждый месяц — это один из семи шагов этой статьи. Так за год вы пройдёте их все, а во втором полугодии закрепите</p>
+      <div class="months" aria-label="Фокус каждого месяца">
+        <div><span>01</span><span>Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни<small>шаги 1–2</small></span></div>
+        <div><span>02</span><span>Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их<small>шаг 3</small></span></div>
+        <div><span>03</span><span>Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно<small>шаг 4</small></span></div>
+        <div><span>04</span><span>Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт<small>шаг 5</small></span></div>
+        <div><span>05</span><span>Записываю три идеи роста дохода и пробую первую<small>шаг 6</small></span></div>
+        <div><span>06</span><span>Вхожу в локин. Подвожу итоги полугода<small>шаг 7</small></span></div>
+        <div><span>07</span><span>Пересчитываю базу. Проверяю, сколько осталось до первой цели<small>шаг 2</small></span></div>
+        <div><span>08</span><span>Прохожу фильтр покупки перед каждой тратой вне базы<small>фильтр</small></span></div>
+        <div><span>09</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
+        <div><span>10</span><span>Пробую следующую идею роста дохода<small>шаг 6</small></span></div>
+        <div><span>11</span><span>Считаю итоговую динамику капитала. Держу локин до конца<small>шаги 2, 7</small></span></div>
+        <div><span>12</span><span>Подвожу итог года. Формулирую следующую цель</span></div>
+      </div>
+      <div class="trk" id="trk">
+        <div class="trk-tabs" role="tablist" aria-label="Месяц трекера"><button type="button" role="tab" data-m="1" aria-selected="true">01</button><button type="button" role="tab" data-m="2" aria-selected="false">02</button><button type="button" role="tab" data-m="3" aria-selected="false">03</button><button type="button" role="tab" data-m="4" aria-selected="false">04</button><button type="button" role="tab" data-m="5" aria-selected="false">05</button><button type="button" role="tab" data-m="6" aria-selected="false">06</button><button type="button" role="tab" data-m="7" aria-selected="false">07</button><button type="button" role="tab" data-m="8" aria-selected="false">08</button><button type="button" role="tab" data-m="9" aria-selected="false">09</button><button type="button" role="tab" data-m="10" aria-selected="false">10</button><button type="button" role="tab" data-m="11" aria-selected="false">11</button><button type="button" role="tab" data-m="12" aria-selected="false">12</button><button type="button" role="tab" data-m="year" aria-selected="false">год</button></div>
+        <div class="trk-month" id="trk-month">
+          <div class="trk-head"><span class="trk-H">месяц</span><span class="trk-H" id="trk-n">01</span></div>
+          <p class="trk-focus" id="trk-focus"></p>
+          <div class="trk-table">
+          <div class="trk-th"><span>Показатель</span><span>значение / отметка</span></div>
+          <div class="trk-row"><label for="tf-inc">Доход за месяц<small>шаг 6</small></label><input type="text" id="tf-inc" data-f="inc" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-base">Уложилась ли я в свою базу?<small>шаг 2</small></span><div class="yn" role="group" aria-labelledby="tl-base" data-f="base"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-saved">Отложено за месяц<small>шаг 2</small></label><input type="text" id="tf-saved" data-f="saved" autocomplete="off"></div>
+          <div class="trk-row"><label for="tf-total">Накоплено всего<small>шаг 2</small></label><input type="text" id="tf-total" data-f="total" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-work">Все свободные деньги работают под процент?<small>шаг 5</small></span><div class="yn" role="group" aria-labelledby="tl-work" data-f="work"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-eyes">От каких трат «для чужих глаз» отказалась<small>шаг 3</small></label><input type="text" id="tf-eyes" data-f="eyes" autocomplete="off"></div>
+          <div class="trk-row"><label for="tf-grow">Что сделала для роста дохода<small>шаг 6</small></label><input type="text" id="tf-grow" data-f="grow" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-lock">Локин соблюдён?<small>шаг 7</small></span><div class="yn" role="group" aria-labelledby="tl-lock" data-f="lock"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-insight">Главный инсайт месяца</label><input type="text" id="tf-insight" data-f="insight" autocomplete="off"></div>
+          </div>
+          <div class="trk-box"><i></i><i></i><i></i><i></i><label for="tf-better">Что хочу улучшить в следующем месяце:</label><textarea id="tf-better" data-f="better"></textarea></div>
+        </div>
+        <div class="trk-year" id="trk-year" hidden>
+          <div class="trk-head"><span class="trk-H">год на одной странице</span></div>
+          <p class="trk-focus">Цифры подтягиваются из каждого месяца, который вы заполнили</p>
+          <table><thead><tr><th>Месяц</th><th>Доход</th><th>Отложено</th><th>Накоплено всего</th></tr></thead><tbody id="trk-ybody"></tbody></table>
+        </div>
+        <p class="trk-note">Записи трекера сохраняются в этом браузере, как и ответы в заданиях</p>
+      </div>
+      <div class="dl indent-s">
+        <a class="copy-btn" href="files/lowkey-rich-treker-12-mesyacev.pdf" download="Трекер на 12 месяцев · Елизавета Савкова.pdf">скачать трекер для печати</a>
+        <p class="small muted">PDF для печати на A4: как пользоваться, по странице на каждый месяц, итоги полугода, год на одной странице и итоги года. Распечатайте и заполняйте от руки</p>
+      </div>
+    </div>
+  </section>
+
+
   <header class="hero" id="start">
-    <p class="first">Я убеждена, что за один год можно кардинально изменить свой финансовый уровень. И мне в этом помог подход lowkey rich</p>
+    <p class="first">Я убеждена, что за один год можно кардинально изменить свой финансовый уровень</p>
     <p class="indent-s">Ровно год назад я начала разбираться в теме финансов, и единственное, о чём я жалею, — что не сделала этого раньше</p>
-    <p class="indent">Если раньше я всегда хорошо зарабатывала, но практически все деньги тратила, то в этом году мне удалось создать накопления, капитал, пассивный доход. И ровно год назад, в декабре прошлого года, я начала жить по принципу lowkey rich, который мне передал мой учитель</p>
-    <p class="indent-s">В этой статье я поделюсь этим принципом и действиями, которые помогут приблизиться к финансовой свободе</p>
+    <p class="indent">Если раньше я всегда хорошо зарабатывала, но практически все деньги тратила, то в этом году мне удалось создать накопления, капитал, пассивный доход</p>
+    <p class="indent-s">В этой статье я поделюсь принципами и действиями, которые помогут приблизиться к финансовой свободе</p>
     <div class="photo-row wide">
       <p class="zero">если вы хотите изменить свою жизнь за следующий год, то главное, что стоит сделать, — это изменить своё финансовое положение, потому что все изменения последуют за этим</p>
       <figure><img src="img/apartment.jpg" alt="Светлая квартира с высокими окнами, ноги в джинсах на кровати"></figure>
@@ -307,14 +366,13 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
     <p class="indent-s">Когда в финансах порядок, в жизни становится меньше тревоги, меньше стресса.<br>Мы можем жить так, как мы хотим, а не так, как надо ради того, чтобы заработать. Мы придумываем новые идеи, свежие решения вместо того, чтобы постоянно забивать свою голову мыслями «а где взять деньги на следующий месяц»</p>
     <p class="indent">Вместо того чтобы ставить миллион целей по всем сферам жизни, год назад я поставила себе одну цель — выйти на кардинально другой финансовый уровень.<br>А за этим последовали и все сопутствующие изменения</p>
     <p class="indent-s">И сейчас лучшее время, чтобы это сделать — ведь в декабре мы закладываем основу на следующий год</p>
-    <p class="indent">Поэтому давайте разбираться с этим подходом: как он работает, в чём его принципы и как его внедрить вам)</p>
+    <p class="indent">Поэтому давайте разбираться, как это работает и как это внедрить вам)</p>
   </header>
 
   <section id="zero">
     <div class="stack">
       <div class="head">
-        <p class="lead-sm">почему я вообще решила пересмотреть свои отношения с финансами?</p>
-        <h2 class="script h2-q">и почему в моей жизни появился подход lowkey rich</h2>
+        <h2 class="script h2-q">почему я вообще решила пересмотреть свои отношения с финансами?</h2>
       </div>
       <p class="indent-s">С 19 лет я работаю на себя и хорошо зарабатываю. Но никто никогда не учил меня, как обращаться с деньгами и как они вообще работают. Как только я дорвалась до хороших денег, я начала тратить их абсолютно бездумно. Жила в парадигме <span class="br">чем больше тратишь, тем больше зарабатываешь</span>. И это работало</p>
       <p class="indent">До прошлого года. У меня случился сильнейший личностный кризис, а за ним финансовый: почти весь год я не могла работать. Плюс серия неожиданных жизненных обстоятельств. И у человека, который много зарабатывал и жил шикарный уровень жизни, на счетах остался ноль</p>
@@ -323,60 +381,18 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
         <p class="lead-sm">и тут в моей жизни появился учитель</p>
         <p class="t-name">Светлана</p>
         <p>Женщина, капитала которой хватит на много поколений вперёд. У неё много бизнесов. И по ней вы никогда этого не скажете: она не обвешана кричащими брендами и никогда не транслирует напоказ, что у неё есть деньги</p>
-        <p>Я ни разу не видела, чтобы она зашла в бутик и накупила себе брендовой одежды или новую сумочку. Зато по десять раз в год я вижу её в невероятных путешествиях, в лучших местах этого мира. Именно в разговорах с ней у меня родилось чёткое понимание, что такое lowkey rich</p>
+        <p>Я ни разу не видела, чтобы она зашла в бутик и накупила себе брендовой одежды или новую сумочку. Зато по десять раз в год я вижу её в невероятных путешествиях, в лучших местах этого мира. Именно в разговорах с ней у меня родилось чёткое понимание, как обращаться с деньгами</p>
         <div class="audio" data-src="audio/podcast-svetlana.mp3" data-title="подкаст: разговор про деньги со Светланой"><span class="dot"></span>подкаст: разговор про деньги со Светланой</div>
         <p class="small muted">Кусочек нашего двухчасового разговора, 20 минут. Светлана разрешила им поделиться. Подобный разговор однажды кардинально изменил моё отношение к деньгам. Этот подкаст есть и <a href="https://t.me/elizavetasavkovaa/2653" target="_blank" rel="noopener">в моём телеграм-канале</a></p>
       </div>
     </div>
   </section>
 
-  <section id="what">
-    <div class="stack">
-      <div class="head">
-        <p class="lead-sm">если совсем простыми словами</p>
-        <h2 class="script">что такое lowkey rich</h2>
-      </div>
-      <p class="quote indent-s">это когда ты не пытаешься показать всем, что у тебя есть деньги. вместо того чтобы тратить направо и налево, ты создаёшь себе накопления и капитал</p>
-      <p class="indent">Девушка lowkey rich может позволить себе многое, но не тратит деньги впустую. Несмотря на возможность позволить себе всё, что она захочет, она очень осознанно относится к деньгам, ведь ей не нужно никому ничего доказывать. Это даёт очень сильную внутреннюю устойчивость</p>
-      <div class="split">
-        <div class="out">
-          <span class="label">внешнее</span>
-          <span class="hint">что видят другие</span>
-          <ul>
-            <li>спокойно отказывается от чего-то, сказав: «это вне моего бюджета»</li>
-            <li>не совершает лишних импульсивных покупок</li>
-            <li>живёт довольно private жизнь: ничего не делает напоказ и не для того, чтобы похвастаться в инстаграме</li>
-          </ul>
-        </div>
-        <div class="in">
-          <span class="label">внутреннее</span>
-          <span class="hint">что есть у неё</span>
-          <ul>
-            <li>накопления, которых хватит на годы вперёд</li>
-            <li>деньги, которые приносят новые деньги: они не лежат «под подушкой», а работают под проценты (вклады, депозиты и другие инвестиции)</li>
-            <li>чёткое понимание своих ценностей: на что она готова тратить деньги, а на что нет</li>
-          </ul>
-        </div>
-      </div>
-      <p class="lead-sm indent-s">lowkey rich — это когда деньги перестают принимать решения за тебя</p>
-      <p class="indent">Что это значит? «Конечная» цель создания своего капитала и накоплений — создать себе возможность принимать решения, опираясь на свои желания и ценности, а не на то, могу ли я себе это позволить</p>
-      <p class="indent-s">Обычно, когда денег ограниченное количество, первая мысль: а хватит ли мне денег? а могу ли я себе это позволить? а не слишком ли это дорого? То есть первая мысль всегда о деньгах. В конечном счёте задача подхода lowkey rich — создать для себя ту точку, в которой деньги перестают быть проблемой</p>
-      <div class="first-thought indent-s">
-        <div><span>Нужно к хорошему частному врачу?</span><span>первая мысль не о деньгах</span></div>
-        <div><span>Хочешь уйти из отношений, которые тебя разрушают?</span><span>первая мысль не о деньгах</span></div>
-        <div><span>Хочешь дать детям хорошее образование?</span><span>первая мысль не о деньгах</span></div>
-      </div>
-      <p class="indent">И сразу пометочка: я не выступаю здесь как девушка lowkey rich, которая уже всё в этой жизни поняла. Я сама иду этот путь. Но уже сейчас внедряю принципы этого подхода и вижу колоссальные изменения</p>
-    </div>
-  </section>
-
-
   <section id="steps">
     <div class="stack">
       <div class="head">
-        <p class="lead-sm">как внедрить в свою жизнь</p>
-        <h2 class="script">подход lowkey rich</h2>
         <p class="lead-sm">семь шагов</p>
+        <h2 class="script h2-q">что сделать, чтобы начать свой путь в финансовой свободе?</h2>
       </div>
       <p class="indent-s">Здесь нет ничего сложного и ни одного действия, которое я не сделала бы сама. Начать можно прямо сегодня. Ответы в заданиях сохраняются в этом браузере, а в конце их можно скопировать себе</p>
     </div>
@@ -430,7 +446,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
 
     <article class="step" id="step3">
       <div class="step-head"><span class="step-n">3</span><h3>найди траты «для чужих глаз»</h3></div>
-      <p class="indent-s">Это то, в чём мне больше всего помог lowkey rich. Тогда для меня было просто невыносимо в чём-то себе отказать. Все траты были подтверждением того, что я молодец, подтверждением статуса, картинки</p>
+      <p class="indent-s">Раньше для меня было просто невыносимо в чём-то себе отказать. Все траты были подтверждением того, что я молодец, подтверждением статуса, картинки</p>
       <p class="indent">На самом деле это были траты, навеянные страхом быть недостаточно классной: постоянное такси, дорогая квартира в центре, одежда из шоурумов на один раз, рестораны, кофе три раза в день, потому что «это же задаёт настроение». Я убрала всё, что мне не нужно, но казалось общественно одобряемым. И это высвободило огромную часть бюджета</p>
       <p class="quote indent-s">если бы этого никто никогда не увидел, я бы всё ещё этого хотела?</p>
       <p class="indent-s">Задавайте себе этот вопрос перед каждой крупной покупкой. Всё, на что ответ «нет», — траты для чужих глаз</p>
@@ -446,8 +462,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
 
     <article class="step" id="step4">
       <div class="step-head"><span class="step-n">4</span><h3>оставь то, что правда твоё</h3></div>
-      <p class="indent-s">Принцип lowkey rich вовсе не подразумевает, что на всём нужно экономить, во всём себе отказывать и только откладывать деньги. Конечно же, нет, потому что главный фокус должен быть на том, как зарабатывать больше. Только на одной экономии богатой не станешь. Но при этом важно не заниматься расточительством и не тратить деньги впустую на всё подряд</p>
-      <p class="indent">Принцип lowkey rich подразумевает, что вы чётко знаете свои ценности: на чём вы не готовы экономить, а на чём сэкономить можете, чтобы не ужиматься и не снижать свой уровень жизни себе во вред, но при этом не совершать лишних трат</p>
+      <p class="indent-s">Мой подход вовсе не подразумевает, что на всём нужно экономить, во всём себе отказывать и только откладывать деньги. Конечно же, нет, потому что главный фокус должен быть на том, как зарабатывать больше. Только на одной экономии богатой не станешь. Но при этом важно не заниматься расточительством и не тратить деньги впустую на всё подряд</p>
+      <p class="indent">Он подразумевает, что вы чётко знаете свои ценности: на чём вы не готовы экономить, а на чём сэкономить можете, чтобы не ужиматься и не снижать свой уровень жизни себе во вред, но при этом не совершать лишних трат</p>
       <p class="indent-s">Например, я просто обожаю путешествовать, это даёт мне ресурс. Сейчас я на всю зиму приехала в Кейптаун, на Новый год полечу в Европу. Это путешествие даёт мне ресурс, огромный стимул зарабатывать больше, придумывать новые идеи. Это вообще главное, что является моей мотивацией зарабатывать</p>
       <p class="indent">Поэтому если я просто откажу себе в путешествиях, в том, чтобы жить в красивых, вдохновляющих местах, я просто потухну, у меня не будет никакой энергии. Я трачу много денег на путешествия, на хорошее жильё, чтобы чувствовать себя в поездках комфортно. Это моя ценность. Но при этом в моих тратах нет брендовых вещей, сумок и прочего, потому что сейчас это не является моей ценностью</p>
       <p class="indent-s">Есть вещи, на которые я выбираю не тратить деньги. А есть вещи, которые я учитываю, например путешествия. Они являются моими тратами, я действительно направляю туда много денег, но при этом не трачу кучу денег просто на всё подряд</p>
@@ -495,7 +511,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
 
     <article class="step" id="step6">
       <div class="step-head"><span class="step-n">6</span><h3>расти в доходе</h3></div>
-      <p class="indent-s">Только на экономии финансово свободной и богатой не стать. Одна из главных причин, почему lowkey rich дал мне такой результат в этом году: я не только перестала сливать деньги, но и поставила себе задачу искать возможности и проекты</p>
+      <p class="indent-s">Только на экономии финансово свободной и богатой не стать. Одна из главных причин, почему у меня получился такой результат в этом году: я не только перестала сливать деньги, но и поставила себе задачу искать возможности и проекты</p>
       <p class="indent">Для меня в этом году ключевым фактором роста в доходе стали две вещи. Первое — новый проект, который я строила в партнёрстве, и второе — свой блог. За этот год он вырос с 9 000 аудитории до 98 000, и, конечно же, это напрямую повлияло на кратный рост моих доходов</p>
       <p class="indent-s">Не бойтесь ставить финансовые цели и хотеть больше денег. Да, не всё получится. У меня тоже получается далеко не всё. Но из пяти попыток одна становится поворотной</p>
       <div class="teacher">
@@ -536,7 +552,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
     <div class="stack">
       <div class="head">
         <p class="lead-sm">три вопроса перед покупкой</p>
-        <h2 class="script">lowkey-фильтр</h2>
+        <h2 class="script">фильтр покупки</h2>
       </div>
       <p class="indent-s">Перед любой покупкой, которая не входит в вашу базу, пройдите этот фильтр. В 99% случаев то, что я вот так спонтанно хочу, я через день забываю, хотя в моменте кажется, что без этого невозможно жить</p>
       <div class="filter" id="filter-box">
@@ -560,62 +576,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
       <p class="quote indent-s">даже если сегодня у вас на счетах ноль, через год вы можете быть абсолютно финансово свободной</p>
       <p class="indent">Вы никогда не знаете, какой проект, какая встреча, какое партнёрство или идея станут поворотными. Но есть одна важная вещь. В этом году я сделала свой самый большой результат в деньгах. И впервые не слила его: 90% я сохранила и приумножила</p>
-      <p class="indent-s">Раньше у меня тоже бывали классные результаты. Но деньги просто растворялись, я даже не знаю куда. Большая часть наших денег пропадает незаметно, в незначительных и неосознанных тратах. Lowkey rich — это про то, чтобы ваш прорыв остался с вами</p>
-    </div>
-  </section>
-
-  <section id="tracker">
-    <div class="stack">
-      <div class="head">
-        <p class="lead-sm">план на год</p>
-        <h2 class="script">трекер на 12 месяцев</h2>
-      </div>
-      <p class="indent-s">Заполняйте одну страницу в конце каждого месяца — это займёт 5 минут, а через год вы увидите всю картину целиком</p>
-      <p class="indent">Каждый месяц — это один из семи шагов этой статьи. Так за год вы пройдёте их все, а во втором полугодии закрепите</p>
-      <div class="months" aria-label="Фокус каждого месяца">
-        <div><span>01</span><span>Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни<small>шаги 1–2</small></span></div>
-        <div><span>02</span><span>Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их<small>шаг 3</small></span></div>
-        <div><span>03</span><span>Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно<small>шаг 4</small></span></div>
-        <div><span>04</span><span>Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт<small>шаг 5</small></span></div>
-        <div><span>05</span><span>Записываю три идеи роста дохода и пробую первую<small>шаг 6</small></span></div>
-        <div><span>06</span><span>Вхожу в локин. Подвожу итоги полугода<small>шаг 7</small></span></div>
-        <div><span>07</span><span>Пересчитываю базу. Проверяю, сколько осталось до первой цели<small>шаг 2</small></span></div>
-        <div><span>08</span><span>Прохожу lowkey-фильтр перед каждой покупкой вне базы<small>фильтр</small></span></div>
-        <div><span>09</span><span>Усиливаю то, что уже работает. Убираю то, что не работает</span></div>
-        <div><span>10</span><span>Пробую следующую идею роста дохода<small>шаг 6</small></span></div>
-        <div><span>11</span><span>Считаю итоговую динамику капитала. Держу локин до конца<small>шаги 2, 7</small></span></div>
-        <div><span>12</span><span>Подвожу итог года. Формулирую следующую цель</span></div>
-      </div>
-      <div class="trk" id="trk">
-        <div class="trk-tabs" role="tablist" aria-label="Месяц трекера"><button type="button" role="tab" data-m="1" aria-selected="true">01</button><button type="button" role="tab" data-m="2" aria-selected="false">02</button><button type="button" role="tab" data-m="3" aria-selected="false">03</button><button type="button" role="tab" data-m="4" aria-selected="false">04</button><button type="button" role="tab" data-m="5" aria-selected="false">05</button><button type="button" role="tab" data-m="6" aria-selected="false">06</button><button type="button" role="tab" data-m="7" aria-selected="false">07</button><button type="button" role="tab" data-m="8" aria-selected="false">08</button><button type="button" role="tab" data-m="9" aria-selected="false">09</button><button type="button" role="tab" data-m="10" aria-selected="false">10</button><button type="button" role="tab" data-m="11" aria-selected="false">11</button><button type="button" role="tab" data-m="12" aria-selected="false">12</button><button type="button" role="tab" data-m="year" aria-selected="false">год</button></div>
-        <div class="trk-month" id="trk-month">
-          <div class="trk-head"><span class="trk-H">месяц</span><span class="trk-H" id="trk-n">01</span></div>
-          <p class="trk-focus" id="trk-focus"></p>
-          <div class="trk-table">
-          <div class="trk-th"><span>Показатель</span><span>значение / отметка</span></div>
-          <div class="trk-row"><label for="tf-inc">Доход за месяц<small>шаг 6</small></label><input type="text" id="tf-inc" data-f="inc" autocomplete="off"></div>
-          <div class="trk-row"><span id="tl-base">Уложилась ли я в свою базу?<small>шаг 2</small></span><div class="yn" role="group" aria-labelledby="tl-base" data-f="base"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
-          <div class="trk-row"><label for="tf-saved">Отложено за месяц<small>шаг 2</small></label><input type="text" id="tf-saved" data-f="saved" autocomplete="off"></div>
-          <div class="trk-row"><label for="tf-total">Накоплено всего<small>шаг 2</small></label><input type="text" id="tf-total" data-f="total" autocomplete="off"></div>
-          <div class="trk-row"><span id="tl-work">Все свободные деньги работают под процент?<small>шаг 5</small></span><div class="yn" role="group" aria-labelledby="tl-work" data-f="work"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
-          <div class="trk-row"><label for="tf-eyes">От каких трат «для чужих глаз» отказалась<small>шаг 3</small></label><input type="text" id="tf-eyes" data-f="eyes" autocomplete="off"></div>
-          <div class="trk-row"><label for="tf-grow">Что сделала для роста дохода<small>шаг 6</small></label><input type="text" id="tf-grow" data-f="grow" autocomplete="off"></div>
-          <div class="trk-row"><span id="tl-lock">Локин соблюдён?<small>шаг 7</small></span><div class="yn" role="group" aria-labelledby="tl-lock" data-f="lock"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
-          <div class="trk-row"><label for="tf-insight">Главный инсайт месяца</label><input type="text" id="tf-insight" data-f="insight" autocomplete="off"></div>
-          </div>
-          <div class="trk-box"><i></i><i></i><i></i><i></i><label for="tf-better">Что хочу улучшить в следующем месяце:</label><textarea id="tf-better" data-f="better"></textarea></div>
-        </div>
-        <div class="trk-year" id="trk-year" hidden>
-          <div class="trk-head"><span class="trk-H">год на одной странице</span></div>
-          <p class="trk-focus">Цифры подтягиваются из каждого месяца, который вы заполнили</p>
-          <table><thead><tr><th>Месяц</th><th>Доход</th><th>Отложено</th><th>Накоплено всего</th></tr></thead><tbody id="trk-ybody"></tbody></table>
-        </div>
-        <p class="trk-note">Записи трекера сохраняются в этом браузере, как и ответы в заданиях</p>
-      </div>
-      <div class="dl indent-s">
-        <a class="copy-btn" href="files/lowkey-rich-treker-12-mesyacev.pdf" download="Трекер на 12 месяцев · lowkey rich.pdf">скачать трекер для печати</a>
-        <p class="small muted">PDF для печати на A4: как пользоваться, по странице на каждый месяц, итоги полугода, год на одной странице и итоги года. Распечатайте и заполняйте от руки</p>
-      </div>
+      <p class="indent-s">Раньше у меня тоже бывали классные результаты. Но деньги просто растворялись, я даже не знаю куда. Большая часть наших денег пропадает незаметно, в незначительных и неосознанных тратах. Эта статья — про то, чтобы ваш прорыв остался с вами</p>
     </div>
   </section>
 
@@ -716,7 +677,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
   });
 
   // трекер на 12 месяцев
-  var TM=[["Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни", "шаги 1–2"], ["Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их", "шаг 3"], ["Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно", "шаг 4"], ["Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт", "шаг 5"], ["Записываю три идеи роста дохода и пробую первую", "шаг 6"], ["Вхожу в локин. Подвожу итоги полугода", "шаг 7"], ["Пересчитываю базу. Проверяю, сколько осталось до первой цели", "шаг 2"], ["Прохожу lowkey-фильтр перед каждой покупкой вне базы", "фильтр"], ["Усиливаю то, что уже работает. Убираю то, что не работает", ""], ["Пробую следующую идею роста дохода", "шаг 6"], ["Считаю итоговую динамику капитала. Держу локин до конца", "шаги 2, 7"], ["Подвожу итог года. Формулирую следующую цель", ""]];
+  var TM=[["Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни", "шаги 1–2"], ["Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их", "шаг 3"], ["Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно", "шаг 4"], ["Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт", "шаг 5"], ["Записываю три идеи роста дохода и пробую первую", "шаг 6"], ["Вхожу в локин. Подвожу итоги полугода", "шаг 7"], ["Пересчитываю базу. Проверяю, сколько осталось до первой цели", "шаг 2"], ["Прохожу фильтр покупки перед каждой тратой вне базы", "фильтр"], ["Усиливаю то, что уже работает. Убираю то, что не работает", ""], ["Пробую следующую идею роста дохода", "шаг 6"], ["Считаю итоговую динамику капитала. Держу локин до конца", "шаги 2, 7"], ["Подвожу итог года. Формулирую следующую цель", ""]];
   var TF=[["inc", "Доход за месяц"], ["base", "Уложилась ли я в свою базу?"], ["saved", "Отложено за месяц"], ["total", "Накоплено всего"], ["work", "Все свободные деньги работают под процент?"], ["eyes", "От каких трат «для чужих глаз» отказалась"], ["grow", "Что сделала для роста дохода"], ["lock", "Локин соблюдён?"], ["insight", "Главный инсайт месяца"], ["better", "Что хочу улучшить в следующем месяце"]];
   var cur=1,trk=document.getElementById("trk");
   function tk(m,f){return "lkr-trk-"+m+"-"+f}
@@ -774,7 +735,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
   // копирование ответов
   var btn=document.getElementById("copy-answers"),st=document.getElementById("copy-status"),fb=document.getElementById("copy-fallback");
   function collect(){
-    var parts=["Мои ответы · lowkey rich: план на год",""];
+    var parts=["Мои ответы · план на год",""];
     document.querySelectorAll("[data-save]").forEach(function(el){
       var lab=document.querySelector('label[for="'+el.id+'"]');
       var name=lab?lab.childNodes[0].textContent.trim():el.id;

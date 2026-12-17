@@ -325,7 +325,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
         <h2 class="script">трекер на 12 месяцев</h2>
       </div>
       <p class="indent-s">Заполняйте одну страницу в конце каждого месяца. Это займёт 5 минут. Через год вы увидите, к каким результатам удалось прийти благодаря этому</p>
-      <p class="indent">Каждый месяц — один из семи шагов этой статьи. Так за год вы пройдёте их все, а во втором полугодии закрепите результаты</p>
+      <p class="indent">Каждый месяц — один из девяти шагов этой статьи. Так за год вы пройдёте их все, а во втором полугодии закрепите результаты</p>
       <div class="trk" id="trk">
         <div class="trk-tabs" role="tablist" aria-label="Месяц трекера"><button type="button" role="tab" data-m="1" aria-selected="true">01</button><button type="button" role="tab" data-m="2" aria-selected="false">02</button><button type="button" role="tab" data-m="3" aria-selected="false">03</button><button type="button" role="tab" data-m="4" aria-selected="false">04</button><button type="button" role="tab" data-m="5" aria-selected="false">05</button><button type="button" role="tab" data-m="6" aria-selected="false">06</button><button type="button" role="tab" data-m="7" aria-selected="false">07</button><button type="button" role="tab" data-m="8" aria-selected="false">08</button><button type="button" role="tab" data-m="9" aria-selected="false">09</button><button type="button" role="tab" data-m="10" aria-selected="false">10</button><button type="button" role="tab" data-m="11" aria-selected="false">11</button><button type="button" role="tab" data-m="12" aria-selected="false">12</button><button type="button" role="tab" data-m="year" aria-selected="false">год</button></div>
         <div class="trk-month" id="trk-month">
@@ -333,16 +333,17 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
           <p class="trk-focus" id="trk-focus"></p>
           <div class="trk-table">
           <div class="trk-th"><span>Показатель</span><span>значение / отметка</span></div>
-          <div class="trk-row"><label for="tf-inc">Доход за месяц<small>шаг 6</small></label><input type="text" id="tf-inc" data-f="inc" inputmode="decimal" autocomplete="off"></div>
-          <div class="trk-row"><span id="tl-base">Уложилась ли я в свою базу?<small>шаг 2</small></span><div class="yn" role="group" aria-labelledby="tl-base" data-f="base"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
-          <div class="trk-row"><label for="tf-saved">Отложено за месяц<small>шаг 2</small></label><input type="text" id="tf-saved" data-f="saved" inputmode="decimal" autocomplete="off"></div>
-          <div class="trk-row"><span id="tl-work">Все свободные деньги работают под процент?<small>шаг 5</small></span><div class="yn" role="group" aria-labelledby="tl-work" data-f="work"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
-          <div class="trk-row"><label for="tf-grow">Что сделала для роста дохода<small>шаг 6</small></label><input type="text" id="tf-grow" data-f="grow" autocomplete="off"></div>
-          <div class="trk-row"><span id="tl-lock">Локин соблюдён?<small>шаг 7</small></span><div class="yn" role="group" aria-labelledby="tl-lock" data-f="lock"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-inc">Доход за месяц<small>шаг 7</small></label><input type="text" id="tf-inc" data-f="inc" inputmode="decimal" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-base">Уложилась ли я в свою базу?<small>шаг 3</small></span><div class="yn" role="group" aria-labelledby="tl-base" data-f="base"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-saved">Отложено за месяц<small>шаг 3</small></label><input type="text" id="tf-saved" data-f="saved" inputmode="decimal" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-work">Все свободные деньги работают под процент?<small>шаг 6</small></span><div class="yn" role="group" aria-labelledby="tl-work" data-f="work"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
+          <div class="trk-row"><label for="tf-grow">Что сделала для роста дохода<small>шаг 7</small></label><input type="text" id="tf-grow" data-f="grow" autocomplete="off"></div>
+          <div class="trk-row"><label for="tf-show">Где я проявилась в этом месяце<small>шаг 8</small></label><input type="text" id="tf-show" data-f="show" autocomplete="off"></div>
+          <div class="trk-row"><span id="tl-lock">Локин соблюдён?<small>шаг 9</small></span><div class="yn" role="group" aria-labelledby="tl-lock" data-f="lock"><button type="button" data-v="да" aria-pressed="false">да</button><button type="button" data-v="нет" aria-pressed="false">нет</button></div></div>
           <div class="trk-row"><label for="tf-insight">Главный инсайт месяца</label><input type="text" id="tf-insight" data-f="insight" autocomplete="off"></div>
           </div>
           <div class="trk-acc">
-            <p class="trk-cap">Где лежат мои деньги<small>шаг 5</small></p>
+            <p class="trk-cap">Где лежат мои деньги<small>шаг 6</small></p>
             <div class="acc-table">
               <div class="acc-th" aria-hidden="true"><span>Где (банк)</span><span>Что это: счёт, вклад, инвестиции</span><span>Сумма</span><span>Процент</span><span>Пришло процентами</span></div>
               <div id="acc-rows"></div>
@@ -383,36 +384,36 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
     <p class="indent">Поэтому давайте разбираться, как это работает и как это внедрить вам)</p>
   </header>
 
-  <section id="zero">
-    <div class="stack">
-      <div class="head">
-        <h2 class="script h2-q">почему я вообще решила пересмотреть свои отношения с финансами?</h2>
-      </div>
-      <p class="indent-s">С 19 лет я работаю на себя и хорошо зарабатываю. Но никто никогда не учил меня, как обращаться с деньгами и как они вообще работают. Как только я дорвалась до хороших денег, я начала тратить их абсолютно бездумно. Жила в парадигме <span class="br">чем больше тратишь, тем больше зарабатываешь</span>. И это работало</p>
-      <p class="indent">До прошлого года. У меня случился сильнейший личностный кризис, а за ним финансовый: почти весь год я не могла работать. Плюс серия неожиданных жизненных обстоятельств. И у человека, который много зарабатывал и жил шикарный уровень жизни, на счетах остался ноль</p>
-      <p class="quote indent-s">кажется, моё прежнее отношение к деньгам дало сбой. оно больше не работает</p>
-      <div class="teacher">
-        <p class="lead-sm">и тут в моей жизни появился учитель</p>
-        <p class="t-name">Светлана</p>
-        <p>Женщина, капитала которой хватит на много поколений вперёд. У неё много бизнесов. И по ней вы никогда этого не скажете: она не обвешана кричащими брендами и никогда не транслирует напоказ, что у неё есть деньги</p>
-        <p>Я ни разу не видела, чтобы она зашла в бутик и накупила себе брендовой одежды или новую сумочку. Зато по десять раз в год я вижу её в невероятных путешествиях, в лучших местах этого мира. Именно в разговорах с ней у меня родилось чёткое понимание, как обращаться с деньгами</p>
-        <div class="audio" data-src="audio/podcast-svetlana.mp3" data-title="подкаст: разговор про деньги со Светланой"><span class="dot"></span>подкаст: разговор про деньги со Светланой</div>
-        <p class="small muted">Кусочек нашего двухчасового разговора, 20 минут. Светлана разрешила им поделиться. Подобный разговор однажды кардинально изменил моё отношение к деньгам. Этот подкаст есть и <a href="https://t.me/elizavetasavkovaa/2653" target="_blank" rel="noopener">в моём телеграм-канале</a></p>
-      </div>
-    </div>
-  </section>
-
   <section id="steps">
     <div class="stack">
       <div class="head">
-        <p class="lead-sm">семь шагов</p>
+        <p class="lead-sm">девять шагов</p>
         <h2 class="script h2-q">что сделать, чтобы начать свой путь в финансовой свободе?</h2>
       </div>
       <p class="indent-s">Здесь нет ничего сложного и ни одного действия, которое я не сделала бы сама. Начать можно прямо сегодня. Ответы в заданиях сохраняются в этом браузере, а в конце их можно скопировать себе</p>
     </div>
 
     <article class="step" id="step1">
-      <div class="step-head"><span class="step-n">1</span><h3>прими свою точку старта</h3></div>
+      <div class="step-head"><span class="step-n">1</span><h3>напиши свою личную конституцию</h3></div>
+      <p class="indent-s">Первое, что нужно сделать, — написать свою личную конституцию. Знаете, есть конституция государства, а личной конституции почему-то ни у кого нет</p>
+      <p class="indent">Я выписала: что мне действительно важно, какие у меня ценности, идеалы и принципы, которые я не хочу и не буду нарушать</p>
+      <p class="quote indent-s">не что для кого-то круто, не как кто-то обо мне подумает, а искренне то, что считаю я</p>
+      <p class="indent">Именно из этого потом определяются ваши настоящие ценности — что вам действительно важно. И именно в этот момент уходит желание каких-то импульсивных трат, которые на самом деле навязаны обществом, а не являются вашими</p>
+      <div class="task">
+        <div class="t-title">задание: напишите свою личную конституцию</div>
+        <div class="q-list">
+          <div><label for="k-values">Какие у меня ценности и принципы, которые я не хочу и не буду нарушать</label><textarea id="k-values" data-save></textarea></div>
+          <div><label for="k-spend">На что я готова тратить деньги без раздумий — на чём я никогда не буду экономить <span>(например: комфорт, качество еды, здоровье)</span></label><textarea id="k-spend" data-save></textarea></div>
+          <div><label for="k-discomfort">Какие траты доставляют мне внутренний дискомфорт, даже если я могу себе их позволить</label><textarea id="k-discomfort" data-save></textarea></div>
+          <div><label for="k-nobody">Если бы никто не видел моих трат — что бы изменилось в том, что и как я покупаю</label><textarea id="k-nobody" data-save></textarea></div>
+          <div><label for="k-mine">Какая покупка последнего года была на 100% моей — а какая была для чужих глаз</label><textarea id="k-mine" data-save></textarea></div>
+          <div><label for="k-alien">Что в тратах других людей кажется мне чужим, неестественным — то есть неприемлемо лично для меня</label><textarea id="k-alien" data-save></textarea></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="step" id="step2">
+      <div class="step-head"><span class="step-n">2</span><h3>прими свою точку старта</h3></div>
       <p class="indent-s">Какой бы сейчас ни была ваша ситуация, не сопротивляйтесь ей. Когда мы меняем жизнь из насилия над собой, из спешки и желания кому-то что-то доказать, это только забирает энергию. Получается очень сложный, шероховатый рост</p>
       <p class="indent">Принять не значит смириться. Это значит перестать тратить силы на борьбу и начать с того места, где вы есть. Я в своей точке ноль перестала себя ругать и честно сказала себе: окей, сейчас так. И даже немного романтизировала этот этап</p>
       <div class="task">
@@ -422,8 +423,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
     </article>
 
-    <article class="step" id="step2">
-      <div class="step-head"><span class="step-n">2</span><h3>поставь первую цель: накопления</h3></div>
+    <article class="step" id="step3">
+      <div class="step-head"><span class="step-n">3</span><h3>поставь первую цель: накопления</h3></div>
       <p class="indent-s">Первое решение, которое я приняла в точке ноль: главное, над чем я буду работать, — создать себе накопления. Мы даже не говорим сразу про капитал на всю жизнь. Сначала просто накопления</p>
       <p class="quote indent">накопления дают свободу выбирать, а не решать из страха остаться без денег</p>
       <p class="indent-s">С ними можно уйти оттуда, где некомфортно: из проекта, из отношений. Можно взять паузу и подумать. Можно не соглашаться на условия, которые вам не нравятся</p>
@@ -458,8 +459,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
     </article>
 
-    <article class="step" id="step3">
-      <div class="step-head"><span class="step-n">3</span><h3>найди траты «для чужих глаз»</h3></div>
+    <article class="step" id="step4">
+      <div class="step-head"><span class="step-n">4</span><h3>найди траты «для чужих глаз»</h3></div>
       <p class="indent-s">Раньше для меня было просто невыносимо в чём-то себе отказать. Все траты были подтверждением того, что я молодец, подтверждением статуса, картинки</p>
       <p class="indent">На самом деле это были траты, навеянные страхом быть недостаточно классной: постоянное такси, дорогая квартира в центре, одежда из шоурумов на один раз, рестораны, кофе три раза в день, потому что «это же задаёт настроение». Я убрала всё, что мне не нужно, но казалось общественно одобряемым. И это высвободило огромную часть бюджета</p>
       <p class="quote indent-s">если бы этого никто никогда не увидел, я бы всё ещё этого хотела?</p>
@@ -474,8 +475,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
     </article>
 
-    <article class="step" id="step4">
-      <div class="step-head"><span class="step-n">4</span><h3>оставь то, что правда твоё</h3></div>
+    <article class="step" id="step5">
+      <div class="step-head"><span class="step-n">5</span><h3>оставь то, что правда твоё</h3></div>
       <p class="indent-s">Мой подход вовсе не подразумевает, что на всём нужно экономить, во всём себе отказывать и только откладывать деньги. Конечно же, нет, потому что главный фокус должен быть на том, как зарабатывать больше. Только на одной экономии богатой не станешь. Но при этом важно не заниматься расточительством и не тратить деньги впустую на всё подряд</p>
       <p class="indent">Он подразумевает, что вы чётко знаете свои ценности: на чём вы не готовы экономить, а на чём сэкономить можете, чтобы не ужиматься и не снижать свой уровень жизни себе во вред, но при этом не совершать лишних трат</p>
       <p class="indent-s">Например, я просто обожаю путешествовать, это даёт мне ресурс. Сейчас я на всю зиму приехала в Кейптаун, на Новый год полечу в Европу. Это путешествие даёт мне ресурс, огромный стимул зарабатывать больше, придумывать новые идеи. Это вообще главное, что является моей мотивацией зарабатывать</p>
@@ -485,22 +486,6 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       <p class="indent-s">Например, путешествия для меня приоритет, я не готова от них отказываться. Но я легко отказываюсь сейчас от сумок, брендовых вещей и так далее, потому что в данный период моей жизни они не дают мне того ресурса, который дают путешествия</p>
       <p class="indent">И у каждой из нас есть задача понять, какие траты для нас ресурсодающие, от которых мы не можем отказаться, а какие мы можем урезать без урезания своего образа жизни</p>
       <p class="indent-s">У каждой список будет свой, и в этом весь смысл. То, на чём я, например, никогда не экономлю, у кого-то из вас может быть записано в пункт «экономлю спокойно». В этом и суть: важно опираться исключительно на свои ценности и цели</p>
-      <h4 class="sub-h indent-s">личная конституция</h4>
-      <p class="indent-s">Первое, что нужно сделать, — написать свою личную конституцию. Знаете, есть конституция государства, а личной конституции почему-то ни у кого нет</p>
-      <p class="indent">Я выписала: что мне действительно важно, какие у меня ценности, идеалы и принципы, которые я не хочу и не буду нарушать</p>
-      <p class="quote indent-s">не что для кого-то круто, не как кто-то обо мне подумает, а искренне то, что считаю я</p>
-      <p class="indent">Именно из этого потом определяются ваши настоящие ценности — что вам действительно важно. И именно в этот момент уходит желание каких-то импульсивных трат, которые на самом деле навязаны обществом, а не являются вашими</p>
-      <div class="task">
-        <div class="t-title">задание: моя личная конституция</div>
-        <div class="q-list">
-          <div><label for="k-values">Какие у меня ценности и принципы, которые я не хочу и не буду нарушать</label><textarea id="k-values" data-save></textarea></div>
-          <div><label for="k-spend">На что я готова тратить деньги без раздумий — на чём я никогда не буду экономить <span>(например: комфорт, качество еды, здоровье)</span></label><textarea id="k-spend" data-save></textarea></div>
-          <div><label for="k-discomfort">Какие траты доставляют мне внутренний дискомфорт, даже если я могу себе их позволить</label><textarea id="k-discomfort" data-save></textarea></div>
-          <div><label for="k-nobody">Если бы никто не видел моих трат — что бы изменилось в том, что и как я покупаю</label><textarea id="k-nobody" data-save></textarea></div>
-          <div><label for="k-mine">Какая покупка последнего года была на 100% моей — а какая была для чужих глаз</label><textarea id="k-mine" data-save></textarea></div>
-          <div><label for="k-alien">Что в тратах других людей кажется мне чужим, неестественным — то есть неприемлемо лично для меня</label><textarea id="k-alien" data-save></textarea></div>
-        </div>
-      </div>
       <div class="task">
         <div class="t-title">задание: мои правила</div>
         <div class="two">
@@ -510,8 +495,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
     </article>
 
-    <article class="step" id="step5">
-      <div class="step-head"><span class="step-n">5</span><h3>пусть деньги работают</h3></div>
+    <article class="step" id="step6">
+      <div class="step-head"><span class="step-n">6</span><h3>пусть деньги работают</h3></div>
       <p class="indent-s">Все деньги, которые вы не потратили, не должны лежать на карте или под подушкой. Деньги, которые просто лежат, тают каждый год, очень незаметно. Пусть они приносят проценты, а проценты приносят новые проценты</p>
       <p class="indent">Поначалу это кажется незначительным, когда суммы небольшие. Но когда суммы становятся шестизначными, семизначными, процент превращается в колоссальные деньги.</p>
       <p class="quote indent-s">открыла вклад — забыла об этих деньгах</p>
@@ -523,8 +508,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
     </article>
 
-    <article class="step" id="step6">
-      <div class="step-head"><span class="step-n">6</span><h3>расти в доходе</h3></div>
+    <article class="step" id="step7">
+      <div class="step-head"><span class="step-n">7</span><h3>расти в доходе</h3></div>
       <p class="indent-s">Только на экономии финансово свободной и богатой не стать. Одна из главных причин, почему у меня получился такой результат в этом году: я не только перестала сливать деньги, но и поставила себе задачу искать возможности и проекты</p>
       <p class="indent">Для меня в этом году ключевым фактором роста в доходе стали две вещи. Первое — новый проект, который я строила в партнёрстве, и второе — свой блог. За этот год он вырос с 9 000 аудитории до 98 000, и, конечно же, это напрямую повлияло на кратный рост моих доходов</p>
       <p class="indent-s">Не бойтесь ставить финансовые цели и хотеть больше денег. Да, не всё получится. У меня тоже получается далеко не всё. Но из пяти попыток одна становится поворотной</p>
@@ -534,18 +519,47 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
       </div>
       <p class="indent">Самое простое действие: начните говорить. Расскажите знакомым, напишите в блоге, что вы открыты к проектам, клиентам и сотрудничествам. Вам не нужно строить бизнес с нуля. Достаточно найти ещё одну комбинацию того, как применить навыки, которые у вас уже есть</p>
       <div class="task">
-        <div class="t-title">задание: три идеи роста</div>
-        <p class="small muted">Не «начать больше стараться», а конкретно: поднять чек, взять второй проект, начать вести блог, освоить смежную услугу</p>
+        <div class="t-title">задание: опишите свою текущую точку</div>
+        <div><label for="a-earn">Сколько я зарабатываю сейчас в месяц</label><input type="text" id="a-earn" data-save inputmode="decimal" autocomplete="off"></div>
+        <div><label for="a-work-now">Что я делаю для заработка <span>(проект, работа, дело)</span></label><textarea id="a-work-now" data-save></textarea></div>
+      </div>
+      <div class="task">
+        <div class="t-title">задание: три идеи роста дохода</div>
+        <p class="small muted">Как я могу вырасти в текущем деле или найти новый источник дохода? Подумайте минимум три варианта. Не «начать больше стараться», а конкретно: поднять чек, взять второй проект, начать вести блог, освоить смежную услугу</p>
         <div><label for="a-idea1">Идея 1</label><input type="text" id="a-idea1" data-save autocomplete="off"></div>
         <div><label for="a-idea2">Идея 2</label><input type="text" id="a-idea2" data-save autocomplete="off"></div>
         <div><label for="a-idea3">Идея 3</label><input type="text" id="a-idea3" data-save autocomplete="off"></div>
+      </div>
+      <div class="task">
+        <div class="t-title">задание: ежедневный вопрос</div>
+        <p class="small muted">Начиная с сегодня, каждый день перед сном отвечайте на один вопрос. Ведите короткие пометки здесь или в заметках телефона</p>
+        <div><label for="a-daily">Что сегодня я сделала, чтобы заработать больше?</label><textarea id="a-daily" data-save></textarea></div>
       </div>
       <p class="small muted indent-s">Если ваш способ вырасти в доходе — блог, приходите в мой закрытый клуб по блогу и личному бренду «Секрет»</p>
       <div class="indent-s club-cta"><a class="mini-btn" href="https://t.me/blog_reels_club_secret_bot?start=club_secret" target="_blank" rel="noopener">в клуб «Секрет»</a><a class="team-btn" href="https://t.me/savkovaelizaveta" target="_blank" rel="noopener">Если ссылка не открывается, напишите команде</a></div>
     </article>
 
-    <article class="step" id="step7">
-      <div class="step-head"><span class="step-n">7</span><h3>береги свою энергию</h3></div>
+    <article class="step" id="step8">
+      <div class="step-head"><span class="step-n">8</span><h3>проявляйся</h3></div>
+      <p class="indent-s">Возможно, самый неочевидный пункт, но один из важных. За один месяц, когда я активно вела блог и публиковала контент, я выросла больше чем на 10 тысяч подписчиков. Дело в уровне энергии, который запускает проявленность</p>
+      <p class="indent">Отклик от мира, сообщения, вопросы, благодарности — это чувство, которое на самом деле нужно каждому из нас. И оно запускает ещё больше идей и решений. Буквально через несколько дней после того, как я стала активнее показываться, мы с партнёром решили поставить перед собой невероятно вдохновляющую, немного даже пугающую цель — просто потому что появилась эта энергия тотальной веры в себя</p>
+      <p class="quote indent-s">люди сейчас покупают энергию в первую очередь</p>
+      <p class="indent-s">Можно быть суперкрутым экспертом, но если вы в застое, в непроявленности — это чувствуется. И к сожалению или к счастью, люди сейчас идут не только на экспертность, но и на энергию, чтобы к ней подключаться. Не прячьте себя</p>
+      <div class="task">
+        <div class="t-title">задание: моя проявленность</div>
+        <div><label for="a-hide">Где я сейчас прячусь и не показываю себя? <span>(блог, работа, отношения, проект)</span></label><textarea id="a-hide" data-save></textarea></div>
+        <div><label for="a-show">Что я могу опубликовать, сказать, показать уже на этой неделе?</label><textarea id="a-show" data-save></textarea></div>
+        <div class="two">
+          <div><label for="a-pub1">Публикация 1 — дата</label><input type="text" id="a-pub1" data-save autocomplete="off"></div>
+          <div><label for="a-pub2">Публикация 2 — дата</label><input type="text" id="a-pub2" data-save autocomplete="off"></div>
+          <div><label for="a-pub3">Публикация 3 — дата</label><input type="text" id="a-pub3" data-save autocomplete="off"></div>
+          <div><label for="a-pub4">Публикация 4 — дата</label><input type="text" id="a-pub4" data-save autocomplete="off"></div>
+        </div>
+      </div>
+    </article>
+
+    <article class="step" id="step9">
+      <div class="step-head"><span class="step-n">9</span><h3>береги свою энергию</h3></div>
       <p class="indent-s">Этот шаг может прозвучать неожиданно, но для меня он стал одним из главных. Самые денежные идеи и возможности приходят, когда мы расслаблены и в контакте с собой. И когда вся энергия направлена на нас самих, на свои результаты</p>
       <p class="quote indent">я называю это локин, от lock-in: закрыться во имя своей цели</p>
       <p class="indent-s">Во время локина я не трачу ничего лишнего, почти всё откладываю, живу в одинаковом режиме каждый день и много работаю. Свожу до минимума встречи и общение с людьми, особенно с теми, кто мне не близок. Оставляю только качественное взаимодействие с узким кругом людей</p>
@@ -691,8 +705,8 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
   });
 
   // трекер на 12 месяцев
-  var TM=[["Принимаю свою точку старта. Считаю базу и ставлю первую цель — накопления на год спокойной жизни", "шаги 1–2"], ["Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их", "шаг 3"], ["Пишу свою личную конституцию и правила: на чём не экономлю никогда, а на чём экономлю спокойно", "шаг 4"], ["Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт", "шаг 5"], ["Записываю три идеи роста дохода и пробую первую", "шаг 6"], ["Вхожу в локин. Подвожу итоги полугода", "шаг 7"], ["Пересчитываю базу. Проверяю, сколько осталось до первой цели", "шаг 2"], ["Прохожу фильтр покупки перед каждой тратой вне базы", "фильтр"], ["Усиливаю то, что уже работает. Убираю то, что не работает", ""], ["Пробую следующую идею роста дохода", "шаг 6"], ["Считаю итоговую динамику капитала. Держу локин до конца", "шаги 2, 7"], ["Подвожу итог года. Формулирую следующую цель", ""]];
-  var TF=[["inc", "Доход за месяц"], ["base", "Уложилась ли я в свою базу?"], ["saved", "Отложено за месяц"], ["work", "Все свободные деньги работают под процент?"], ["grow", "Что сделала для роста дохода"], ["lock", "Локин соблюдён?"], ["insight", "Главный инсайт месяца"], ["better", "Что хочу улучшить в следующем месяце"]];
+  var TM=[["Пишу свою личную конституцию. Принимаю свою точку старта", "шаги 1–2"], ["Считаю базу и ставлю первую цель — накопления на год спокойной жизни", "шаг 3"], ["Настраиваю учёт. Нахожу траты «для чужих глаз» и убираю их", "шаг 4"], ["Записываю свои правила: на чём не экономлю никогда, а на чём экономлю спокойно", "шаг 5"], ["Перевожу все деньги, которые лежат без процента, на вклад или накопительный счёт", "шаг 6"], ["Записываю три идеи роста дохода и пробую первую. Подвожу итоги полугода", "шаг 7"], ["Проявляюсь: публикую, говорю, показываю то, что делаю", "шаг 8"], ["Вхожу в локин и держу его до конца года", "шаг 9"], ["Пересчитываю базу. Проверяю, сколько осталось до первой цели", "шаг 3"], ["Прохожу фильтр покупки перед каждой тратой вне базы", "фильтр"], ["Пробую следующую идею роста дохода. Усиливаю то, что уже работает, убираю то, что не работает", "шаг 7"], ["Считаю итоговую динамику капитала. Подвожу итог года и формулирую следующую цель", "шаги 3, 6"]];
+  var TF=[["inc", "Доход за месяц"], ["base", "Уложилась ли я в свою базу?"], ["saved", "Отложено за месяц"], ["work", "Все свободные деньги работают под процент?"], ["grow", "Что сделала для роста дохода"], ["show", "Где я проявилась в этом месяце"], ["lock", "Локин соблюдён?"], ["insight", "Главный инсайт месяца"], ["better", "Что хочу улучшить в следующем месяце"]];
   var ACC_F=[["bank","Где (банк)"],["type","Что это"],["sum","Сумма"],["rate","Процент"],["int","Пришло процентами"]];
   var cur=1,trk=document.getElementById("trk");
   function tk(m,f){return "lkr-trk-"+m+"-"+f}
@@ -803,7 +817,7 @@ footer{padding-top:40px;font-size:.82rem;color:var(--muted);text-align:center;di
     document.querySelectorAll("[data-save]").forEach(function(el){
       var lab=document.querySelector('label[for="'+el.id+'"]');
       var name=lab?lab.childNodes[0].textContent.trim():el.id;
-      parts.push(name+": "+(el.value.trim()||"—"));
+      parts.push(name+(/\?$/.test(name)?" ":": ")+(el.value.trim()||"—"));
     });
     if(base.value.trim()){parts.push("Год спокойной жизни: "+cy.textContent);parts.push("Капитал под базу: "+cc.textContent)}
     for(var m=1;m<=12;m++){
